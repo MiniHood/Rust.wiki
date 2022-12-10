@@ -143,7 +143,7 @@ fn main() {
 }
 ```
 
-# LoadLibraryW
+# LoadLibraryW Explanation
 LoadLibraryW is a function in the Windows API that allows you to load a dynamic-link library (DLL) into the address space of a process. This function is similar to LoadLibraryA, but it uses wide (Unicode) strings for the DLL path, rather than narrow (ANSI) strings.
 
 In Rust, you can use the LoadLibraryW function by importing the necessary definitions from the winapi crate and calling the function using the unsafe keyword.
